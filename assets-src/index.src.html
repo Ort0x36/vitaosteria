@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vita Osteria | cucina esperienziale a Termoli, Via Oberdan 3</title>
+<meta name="description" content="Vita Osteria a Termoli: piatti della cucina italiana con prodotti del territorio e vini selezionati. Aperti la sera, mercoledì riposo. Prenota il tuo tavolo su WhatsApp. Via Guglielmo Oberdan 3.">
+{{ROBOTS}}
+<link rel="canonical" href="{{SITE}}">
+<meta name="theme-color" content="#062f6b">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Vita Osteria">
+<meta property="og:title" content="Vita Osteria | cucina esperienziale a Termoli">
+<meta property="og:description" content="Scegli la sera, l'ora e l'occasione: la prenotazione arriva pronta su WhatsApp. Via Oberdan 3, Termoli.">
+<meta property="og:url" content="{{SITE}}">
+<meta property="og:image" content="{{SITE}}og-image.jpg?v={{OG_VER}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Restaurant",
+ "name":"Vita Osteria",
+ "description":"Pensato per far assaporare piatti della cucina italiana usando prodotti territoriali, accostati a vini selezionati.",
+ "url":"{{SITE}}",
+ "image":"{{SITE}}og-image.jpg",
+ "telephone":"+39 347 669 0177",
+ "servesCuisine":["Italiana","Pesce","Cucina locale"],
+ "acceptsReservations":"True",
+ "address":{"@type":"PostalAddress","streetAddress":"Via Guglielmo Oberdan, 3","postalCode":"86039","addressLocality":"Termoli","addressRegion":"CB","addressCountry":"IT"},
+ "geo":{"@type":"GeoCoordinates","latitude":42.0031464,"longitude":14.996172},
+ "openingHoursSpecification":[
+  {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Friday","Saturday","Sunday"],"opens":"19:30","closes":"23:00"},
+  {"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"19:00","closes":"23:00"}
+ ],
+ "sameAs":["https://www.instagram.com/vitaosteria_termoli/"]
+}
+</script>
+<style>
+:root{
+ --navy:#062f6b; --navy-d:#041f49; --navy-l:#0d3f8a;
+ --cream:#f6f1e8; --paper:#fbf8f2; --line:#ddd2c0;
+ --gold:#c9ae7c; --gold-d:#8a6f3e; --taupe:#6e665c;
+ --ink:#18202f; --ink2:#3d4555;
+ --serif:"Newsreader",Georgia,"Times New Roman",serif;
+ --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+ --wrap:1180px; --r:18px;
+ --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17.5px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+.vita,.mano,.vita-s,.bigvita{display:block}
+.vita svg,.mano svg,.vita-s svg,.bigvita svg,.mano-wrap svg{display:block;width:100%;height:auto}
+a{color:inherit}
+[hidden]{display:none!important}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 32px,var(--wrap));margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0 0 1em}
+.kick{font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d)}
+.on-navy .kick{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;border:1.5px solid transparent;font-weight:600;font-size:16.5px;text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background .25s,color .25s,border-color .25s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--navy-d)}
+.btn-gold:hover{background:#d8c094}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-l)}
+.btn-line{border-color:currentColor;background:transparent}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+
+/* topo */
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s}
+.top.solid{background:rgba(4,31,73,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(201,174,124,.25)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;--lv:#fff;--lo:var(--gold);--lr:var(--gold);--lh:#fff}
+.brand .vita{width:104px}
+.brand .mano{width:24px}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a{color:#fff;text-decoration:none;font-size:16px;font-weight:500;opacity:.9}
+.nav a:hover{opacity:1;color:var(--gold)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15.5px;color:var(--navy-d);opacity:1}
+.nav .btn:hover{color:var(--navy-d)}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid rgba(255,255,255,.4);background:transparent;cursor:pointer;position:relative}
+.burger span{position:absolute;left:11px;right:11px;height:2px;background:#fff;border-radius:2px;transition:transform .3s,opacity .3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.menu-open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-open .burger span:nth-child(2){opacity:0}
+.menu-open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:860px){
+ .burger{display:block}
+ .nav{position:fixed;left:0;right:0;top:72px;flex-direction:column;align-items:stretch;gap:0;padding:8px 16px 22px;background:var(--navy-d);border-bottom:1px solid rgba(201,174,124,.3);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,visibility .25s,transform .25s}
+ .menu-open .nav{opacity:1;visibility:visible;transform:none}
+ .nav a{padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.1);font-size:18px}
+ .nav .btn{margin-top:16px;min-height:50px;border-bottom:0}
+ .menu-open .top{background:var(--navy-d)}
+}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;padding:120px 0 90px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 30%,rgba(201,174,124,.16),transparent 70%),radial-gradient(50% 60% at 0% 100%,rgba(13,63,138,.7),transparent 70%);z-index:-1}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+.hero-txt{min-width:0}
+.status{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:999px;border:1px solid rgba(201,174,124,.45);font-size:15.5px;font-weight:500;color:#fff;background:rgba(4,31,73,.4)}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--gold);flex:none}
+.status.open i{background:#7fd49b;box-shadow:0 0 0 0 rgba(127,212,155,.6);animation:ping 2s infinite}
+.status.closed i{background:#e3a07c}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(127,212,155,0)}100%{box-shadow:0 0 0 0 rgba(127,212,155,0)}}
+.hero .bigvita{display:block;width:min(100%,420px);margin:28px 0 22px;--lv:#fff;--lo:var(--gold)}
+.hero h1{font-size:clamp(30px,4vw,46px);font-style:italic;font-weight:400;max-width:20ch}
+.hero .lead{font-size:19px;color:#d9e1ef;max-width:46ch;margin:18px 0 30px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{position:relative;min-width:0;justify-self:center;width:min(100%,460px)}
+.arch{position:relative;border-radius:999px 999px 22px 22px;overflow:hidden;border:1px solid rgba(201,174,124,.5);padding:10px;background:rgba(4,31,73,.5)}
+.arch .ph{border-radius:999px 999px 14px 14px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:opacity .9s var(--ease),transform 6s linear}
+.arch img+img{position:absolute;inset:0}
+.arch img.off{opacity:0}
+.arch img.zoom{transform:scale(1)}
+.mano-wrap{position:absolute;left:-46px;bottom:-30px;width:140px;padding:16px 18px;border-radius:999px 999px 18px 18px;background:var(--paper);box-shadow:0 20px 50px rgba(0,0,0,.3);--lr:var(--gold-d);--lh:var(--navy)}
+.mano-wrap svg .lr{transform-origin:50% 26%;transform-box:view-box;animation:rays 5s ease-in-out infinite}
+@keyframes rays{0%,100%{opacity:.55;transform:scale(.94)}50%{opacity:1;transform:scale(1.04)}}
+.cap{position:absolute;right:-8px;bottom:28px;background:var(--navy-d);color:#fff;border:1px solid rgba(201,174,124,.5);border-radius:14px;padding:10px 14px;font-size:14.5px;max-width:220px;line-height:1.35}
+.cap b{display:block;font-family:var(--serif);font-weight:500;font-size:17px;color:var(--gold)}
+@media (max-width:900px){
+ .hero{padding:104px 0 70px}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);gap:48px}
+ .hero-art{width:min(100% - 40px,380px)}
+ .mano-wrap{left:-20px;width:110px;padding:12px 14px}
+ .cap{right:-16px}
+}
+
+/* faixa da bio */
+.bio{background:var(--cream);border-bottom:1px solid var(--line)}
+.bio .wrap{padding:64px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:center}
+.bio blockquote{margin:0;font-family:var(--serif);font-size:clamp(25px,3vw,36px);line-height:1.22;color:var(--navy)}
+.bio blockquote::before{content:"\201C";display:block;font-size:80px;line-height:.6;color:var(--gold);margin-bottom:6px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pillar{border-top:2px solid var(--navy);padding-top:14px;min-width:0}
+.pillar h3{font-size:22px;color:var(--navy);margin-bottom:6px}
+.pillar p{color:var(--ink2);font-size:16.5px;margin:0}
+@media (max-width:860px){.bio .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.pillars{grid-template-columns:minmax(0,1fr)}}
+
+/* piatti */
+.sec{padding:96px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(34px,4.4vw,54px);color:var(--navy);margin-top:10px}
+.sec-head p{max-width:42ch;color:var(--ink2);margin:0}
+.car{position:relative}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 18px;scroll-padding-inline:2px}
+.track::-webkit-scrollbar{display:none}
+.dish{flex:0 0 calc((100% - 44px)/3);scroll-snap-align:start;min-width:0;margin:0}
+.dish .ph{border-radius:999px 999px 16px 16px;overflow:hidden;aspect-ratio:4/5;background:var(--cream)}
+.dish img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.dish:hover img{transform:scale(1.05)}
+.dish figcaption{padding:16px 4px 0}
+.dish .tag{display:inline-block;font-size:13.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-d)}
+.dish h3{font-size:24px;color:var(--navy);margin:4px 0 6px}
+.dish p{color:var(--ink2);font-size:16.5px;margin:0}
+.arrows{display:flex;gap:10px}
+.arw{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--navy);background:transparent;color:var(--navy);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s,opacity .2s}
+.arw:hover{background:var(--navy);color:#fff}
+.arw:disabled{opacity:.3;cursor:default;background:transparent;color:var(--navy)}
+.arw svg{width:20px;height:20px}
+.car .arw{position:absolute;top:calc(50% - 60px);z-index:2;background:var(--paper)}
+.car .arw.prev{left:-22px}.car .arw.next{right:-22px}
+.car .arw:disabled{opacity:0;pointer-events:none}
+@media (max-width:1240px){.car .arw.prev{left:6px}.car .arw.next{right:6px}}
+@media (max-width:900px){.dish{flex-basis:calc((100% - 22px)/2)}}
+@media (max-width:560px){.dish{flex-basis:84%}.sec-head{flex-direction:column;align-items:flex-start}}
+.note{font-size:15.5px;color:var(--taupe);margin-top:8px}
+
+/* esperienza */
+.exp{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.exp::after{content:"";position:absolute;width:720px;height:720px;right:-260px;top:-240px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(201,174,124,.10) 0 1.2deg,transparent 1.2deg 9deg);-webkit-mask:radial-gradient(closest-side,transparent 30%,#000 32%,#000 70%,transparent 100%);mask:radial-gradient(closest-side,transparent 30%,#000 32%,#000 70%,transparent 100%);animation:spin 90s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.exp .sec-head h2{color:#fff}
+.exp .sec-head p{color:#d9e1ef}
+.exp-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:40px;align-items:start;position:relative;z-index:1}
+.steps{display:grid;gap:14px;min-width:0}
+fieldset{border:0;margin:0;padding:22px;min-width:0;border-radius:var(--r);background:rgba(4,31,73,.55);border:1px solid rgba(201,174,124,.22)}
+legend{float:left;width:100%;padding:0;margin-bottom:14px;font-family:var(--serif);font-size:23px;color:#fff;display:flex;align-items:baseline;gap:12px}
+legend em{font-style:normal;font-family:var(--sans);font-size:14px;font-weight:700;color:var(--navy-d);background:var(--gold);width:28px;height:28px;border-radius:50%;display:inline-grid;place-items:center;flex:none;transform:translateY(-3px)}
+fieldset>*:not(legend){clear:both}
+.days{display:grid;grid-auto-flow:column;grid-auto-columns:84px;gap:10px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:rgba(201,174,124,.5) transparent}
+.chip{position:relative;min-width:0}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;padding:10px 12px;border-radius:14px;border:1.5px solid rgba(255,255,255,.22);cursor:pointer;text-align:center;font-weight:500;font-size:16px;line-height:1.2;transition:background .2s,border-color .2s,color .2s;user-select:none}
+.chip label:hover{border-color:var(--gold)}
+.chip input:checked+label{background:var(--gold);border-color:var(--gold);color:var(--navy-d)}
+.chip input:focus-visible+label{outline:3px solid #fff;outline-offset:2px}
+.days .chip{scroll-snap-align:start}
+.days label{padding:10px 4px}
+.days label small{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.days label b{font-family:var(--serif);font-size:27px;font-weight:500;line-height:1}
+.days label span{font-size:13.5px}
+.rest{font-size:15px;color:#c3cde0;margin:6px 0 0}
+.grid-chips{display:flex;flex-wrap:wrap;gap:10px}
+.grid-chips .chip label{flex-direction:row}
+.people{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.stepper{display:flex;align-items:center;border:1.5px solid rgba(255,255,255,.3);border-radius:999px;overflow:hidden}
+.stepper button{width:52px;height:52px;border:0;background:transparent;color:#fff;font-size:24px;cursor:pointer}
+.stepper button:hover{background:rgba(255,255,255,.08)}
+.stepper output{min-width:64px;text-align:center;font-family:var(--serif);font-size:28px}
+.people p{margin:0;color:#c3cde0;font-size:15.5px;flex:1 1 200px}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.paths .chip label{min-height:96px;padding:14px 10px;gap:4px}
+.paths label b{font-family:var(--serif);font-weight:500;font-size:21px}
+.paths label span{font-size:14px;opacity:.85;font-weight:400}
+.picks{display:flex;gap:10px;overflow-x:auto;margin-top:14px;padding-bottom:8px;scrollbar-width:thin;scrollbar-color:rgba(201,174,124,.5) transparent}
+.pick{flex:0 0 148px;min-width:0;position:relative}
+.pick input{position:absolute;opacity:0;pointer-events:none}
+.pick label{display:block;cursor:pointer;border-radius:14px;overflow:hidden;border:2px solid transparent;background:rgba(255,255,255,.05);transition:border-color .2s}
+.pick img{width:100%;height:110px;object-fit:cover}
+.pick span{display:block;padding:8px 10px 10px;font-size:14.5px;line-height:1.3}
+.pick label::after{content:"";position:absolute;top:8px;right:8px;width:24px;height:24px;border-radius:50%;border:2px solid #fff;background:rgba(4,31,73,.6)}
+.pick input:checked+label{border-color:var(--gold)}
+.pick input:checked+label::after{background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23041f49' stroke-width='3'/%3E%3C/svg%3E") center/16px no-repeat;border-color:var(--gold)}
+.pick input:focus-visible+label{outline:3px solid #fff;outline-offset:2px}
+.picks-h{font-size:15.5px;color:#c3cde0;margin:14px 0 0}
+.field{display:grid;gap:6px;margin-top:12px;min-width:0}
+.field label{font-size:15.5px;color:#d9e1ef}
+.field input,.field textarea,.field select{width:100%;min-width:0;-webkit-appearance:none;appearance:none;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 14px;font-size:17px;color:#fff}
+.field textarea{min-height:84px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#9fb0cc}
+.field input:focus,.field textarea:focus{border-color:var(--gold);outline:none}
+.check{display:flex;align-items:flex-start;gap:12px;margin-top:14px;cursor:pointer;font-size:16.5px}
+.check input{width:22px;height:22px;accent-color:var(--gold);margin-top:2px;flex:none}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media (max-width:560px){.two{grid-template-columns:minmax(0,1fr)}.paths{grid-template-columns:minmax(0,1fr)}.paths .chip label{min-height:64px}}
+
+/* biglietto */
+.ticket{position:sticky;top:96px;background:var(--paper);color:var(--ink);border-radius:8px;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.35);min-width:0}
+.ticket-in{border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-7px;padding:26px 24px 22px;text-align:center}
+.ticket .mano{width:46px;margin:0 auto 4px;--lr:var(--gold-d);--lh:var(--navy)}
+.ticket .t-k{font-size:13.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--taupe)}
+.ticket h3{font-size:30px;font-style:italic;font-weight:400;color:var(--navy);margin:6px 0 16px}
+.ticket dl{margin:0;text-align:left;display:grid;gap:0}
+.ticket dl div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.ticket dt{font-size:13.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-d);padding-top:3px}
+.ticket dd{margin:0;font-family:var(--serif);font-size:19px;color:var(--ink);overflow-wrap:anywhere}
+.ticket dd.empty{color:#a39a8c;font-style:italic}
+.ticket .go{width:100%;margin-top:18px}
+.ticket .alt{display:block;margin-top:12px;font-size:15.5px;color:var(--navy);font-weight:600}
+.prev-note{font-size:14px;color:var(--taupe);margin:10px 0 0;line-height:1.45}
+.ticket .vita-s{width:92px;margin:18px auto 0;--lv:var(--navy);--lo:var(--taupe)}
+@media (max-width:980px){.exp-grid{grid-template-columns:minmax(0,1fr)}.ticket{position:relative;top:0}}
+
+/* eventi */
+.events{padding:96px 0;background:var(--cream)}
+.ev{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+.ev-ph{position:relative;min-width:0}
+.ev-ph .big{border-radius:22px 22px 22px 220px;overflow:hidden}
+.ev-ph .big img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:30% 50%}
+.ev-ph .small{position:absolute;right:-18px;bottom:-34px;width:34%;border-radius:999px 999px 14px 14px;overflow:hidden;border:6px solid var(--cream);box-shadow:0 16px 40px rgba(0,0,0,.18)}
+.ev-txt{min-width:0}
+.ev-txt h2{font-size:clamp(34px,4.4vw,52px);color:var(--navy);margin:10px 0 16px}
+.ev-txt h2 i{font-weight:400}
+.ev-txt p{color:var(--ink2)}
+.dates{list-style:none;padding:0;margin:22px 0 28px;display:grid;gap:0}
+.dates li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.dates li:last-child{border-bottom:1px solid var(--line)}
+.dates b{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--navy)}
+.dates span{color:var(--ink2);font-size:16.5px}
+@media (max-width:900px){.ev{grid-template-columns:minmax(0,1fr);gap:56px}.ev-ph .small{right:8px}}
+@media (max-width:480px){.dates li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* dove */
+.where{padding:96px 0}
+.where-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:stretch}
+.where h2{font-size:clamp(34px,4.4vw,52px);color:var(--navy);margin:10px 0 18px}
+.addr{font-family:var(--serif);font-size:24px;line-height:1.3;color:var(--ink);margin-bottom:20px}
+.hours{width:100%;border-collapse:collapse;margin:8px 0 24px;font-size:17px}
+.hours td{padding:10px 0;border-bottom:1px solid var(--line)}
+.hours td+td{text-align:right}
+.hours tr.today td{color:var(--navy);font-weight:700}
+.hours tr.today td:first-child::after{content:"oggi";margin-left:10px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--navy);color:#fff;padding:2px 8px;border-radius:99px;vertical-align:2px}
+.hours tr.off td{color:var(--taupe)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.badges li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;color:var(--ink2);background:#fff}
+.badges li b{color:var(--navy)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links .btn{min-height:48px}
+.btn-out{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-out:hover{background:var(--navy);color:#fff}
+.map{border-radius:999px 999px 20px 20px;overflow:hidden;min-height:420px;border:1px solid var(--line);background:var(--cream);min-width:0}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+@media (max-width:900px){.where-grid{grid-template-columns:minmax(0,1fr)}.map{border-radius:200px 200px 20px 20px}}
+.hint{font-size:14.5px;color:var(--taupe);margin-top:14px}
+
+/* rodapé */
+footer{background:var(--navy-d);color:#c3cde0;padding:56px 0 40px;font-size:16px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end}
+footer .brandf{--lv:#fff;--lo:var(--gold);--lr:var(--gold);--lh:#fff;display:flex;align-items:flex-end;gap:16px}
+footer .brandf .mano{width:44px}
+footer .brandf .vita{width:150px}
+footer p{margin:14px 0 0}
+footer a{color:#fff}
+.credit{font-size:15px;text-align:right}
+@media (max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}.credit{text-align:left}}
+
+/* barra do celular */
+.mbar{display:none}
+@media (max-width:640px){
+ .mbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,242,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid var(--line);transition:transform .3s,opacity .3s}
+ .mbar .btn{min-height:48px;padding:0 12px;font-size:16px}
+ .menu-open .mbar{opacity:0;visibility:hidden}
+ footer{padding-bottom:110px}
+}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+{{SPRITE}}
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#" aria-label="Vita Osteria, torna su"><span class="mano">{{MANO}}</span><span class="vita">{{VITA}}</span></a>
+  <nav class="nav" id="nav" aria-label="Menu principale">
+   <a href="#piatti">I piatti</a>
+   <a href="#esperienza">Prenota</a>
+   <a href="#eventi">Eventi</a>
+   <a href="#dove">Dove siamo</a>
+   <a class="btn btn-gold" href="#esperienza">Prenota la tua sera</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero on-navy">
+ <div class="wrap">
+  <div class="hero-txt">
+   <p class="status" id="status" role="status"><i></i><span>Aperti la sera, mercoledì riposo</span></p>
+   <span class="bigvita">{{VITA}}</span>
+   <h1>Cucina esperienziale nel cuore di Termoli</h1>
+   <p class="lead">Piatti della cucina italiana con prodotti del territorio, accostati a vini selezionati. In Via Oberdan 3, ogni sera tranne il mercoledì.</p>
+   <div class="ctas">
+    <a class="btn btn-gold" href="#esperienza" data-t="hero_prenota">Prenota la tua sera</a>
+    <a class="btn btn-line" href="#piatti">Guarda i piatti</a>
+   </div>
+  </div>
+  <div class="hero-art rv">
+   <div class="arch"><div class="ph" id="slides">
+    <img src="img/risotto-scampi.jpg" width="1000" height="1251" alt="Risotto con tartare di scampi di Vita Osteria" class="zoom">
+    <img src="img/orata.jpg" width="1100" height="1252" alt="Orata in crema di carote con capperi e bietola saltata" class="off" loading="lazy">
+    <img src="img/vongole.jpg" width="1000" height="1000" alt="Spaghetto alle vongole e bottarga" class="off" loading="lazy">
+   </div></div>
+   <div class="mano-wrap" aria-hidden="true">{{MANO_INLINE}}</div>
+   <p class="cap" id="cap"><b>Risotto</b>con tartare di scampi</p>
+  </div>
+ </div>
+</section>
+
+<section class="bio">
+ <div class="wrap">
+  <blockquote class="rv">Pensato per far assaporare piatti della cucina italiana usando prodotti territoriali, accostati a vini selezionati.</blockquote>
+  <div class="pillars">
+   <div class="pillar rv"><h3>Il territorio</h3><p>Prodotti del Molise e il mare di Termoli, a pochi passi dal locale.</p></div>
+   <div class="pillar rv"><h3>Il vino giusto</h3><p>Una selezione pensata per accompagnare ogni piatto. Chiedi un consiglio.</p></div>
+   <div class="pillar rv"><h3>L'esperienza</h3><p>Il cibo come occasione per creare ricordi insieme, sotto le volte in mattoni.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="piatti">
+ <div class="wrap">
+  <div class="sec-head">
+   <div><p class="kick">Dalla nostra cucina</p><h2>Questa è VITA</h2></div>
+   <p>Alcuni piatti che abbiamo raccontato su Instagram. Il menu della sera si scopre al tavolo, oppure chiedilo su WhatsApp.</p>
+  </div>
+  <div class="car" id="car">
+   <button class="arw prev" aria-label="Piatti precedenti" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button>
+   <div class="track" tabindex="0" aria-label="Piatti di Vita Osteria">
+    <figure class="dish rv"><div class="ph"><img src="img/vongole.jpg" width="1000" height="1000" alt="Spaghetto alle vongole e bottarga" loading="lazy"></div><figcaption><span class="tag">Mare</span><h3>Spaghetto alle vongole e bottarga</h3><p>Tra delicatezza e carattere: il perfetto equilibrio dei sapori del mare.</p></figcaption></figure>
+    <figure class="dish rv"><div class="ph"><img src="img/orata.jpg" width="1100" height="1252" alt="Orata in crema di carote con capperi e bietola saltata" loading="lazy"></div><figcaption><span class="tag">Mare</span><h3>L'Orata</h3><p>In crema di carote con capperi e bietola saltata. Un perfetto contrasto di dolcezze.</p></figcaption></figure>
+    <figure class="dish rv"><div class="ph"><img src="img/risotto-scampi.jpg" width="1000" height="1251" alt="Risotto con tartare di scampi" loading="lazy"></div><figcaption><span class="tag">Mare</span><h3>Risotto con tartare di scampi</h3><p>Il nostro risotto, con gli scampi a crudo e i fiori sopra.</p></figcaption></figure>
+    <figure class="dish rv"><div class="ph"><img src="img/carpaccio.jpg" width="1000" height="1213" alt="Carpaccio su pane tostato con un calice di rosso" loading="lazy"></div><figcaption><span class="tag">Terra</span><h3>Carpaccio</h3><p>Sul pane tostato, con un calice di rosso accanto.</p></figcaption></figure>
+    <figure class="dish rv"><div class="ph"><img src="img/spaghetto.jpg" width="900" height="1092" alt="Spaghetti avvolti sulla forchetta" loading="lazy"></div><figcaption><span class="tag">La pasta</span><h3>Una forchettata di VITA</h3><p>La pasta come piace a noi, da gustare con calma.</p></figcaption></figure>
+    <figure class="dish rv"><div class="ph"><img src="img/menu-vita.jpg" width="900" height="900" alt="Il menu di Vita Osteria sul tavolo apparecchiato" loading="lazy"></div><figcaption><span class="tag">Il menu</span><h3>Brinda con chi ami</h3><p>E lascia che il gusto faccia il resto. Il menu cambia: chiedi quello della sera.</p></figcaption></figure>
+   </div>
+   <button class="arw next" aria-label="Piatti successivi" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+ </div>
+</section>
+
+<section class="sec exp on-navy" id="esperienza">
+ <div class="wrap">
+  <div class="sec-head">
+   <div><p class="kick">L'esperienza inizia qui</p><h2>Componi la tua sera</h2></div>
+   <p>Scegli la sera, l'ora, quanti siete e l'occasione. La richiesta arriva pronta su WhatsApp e ti rispondiamo per confermare.</p>
+  </div>
+  <div class="exp-grid">
+   <form class="steps" id="exp" novalidate>
+    <fieldset>
+     <legend><em>1</em>La sera</legend>
+     <div class="days" id="days"></div>
+     <p class="rest">Il mercoledì riposiamo, quindi non lo trovi in lista.</p>
+    </fieldset>
+    <fieldset>
+     <legend><em>2</em>L'ora</legend>
+     <div class="grid-chips" id="times"></div>
+    </fieldset>
+    <fieldset>
+     <legend><em>3</em>Quanti siete</legend>
+     <div class="people">
+      <div class="stepper"><button type="button" id="minus" aria-label="Una persona in meno">&minus;</button><output id="ppl" aria-live="polite">2</output><button type="button" id="plus" aria-label="Una persona in più">+</button></div>
+      <p id="ppl-note">Per gruppi grandi e feste, guarda anche gli eventi più sotto.</p>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend><em>4</em>L'occasione</legend>
+     <div class="grid-chips" id="occ"></div>
+    </fieldset>
+    <fieldset>
+     <legend><em>5</em>Il percorso</legend>
+     <div class="paths" id="paths"></div>
+     <p class="picks-h" id="picks-h">Ti incuriosisce qualcosa che hai visto su Instagram? Segnalo, lo chiediamo alla cucina.</p>
+     <div class="picks" id="picks"></div>
+     <label class="check"><input type="checkbox" id="wine" checked> Vorrei un consiglio sul vino in abbinamento</label>
+    </fieldset>
+    <fieldset>
+     <legend><em>6</em>Per chi prenotiamo</legend>
+     <div class="two">
+      <div class="field"><label for="nome">Nome</label><input id="nome" autocomplete="given-name" placeholder="Il tuo nome"></div>
+      <div class="field"><label for="allerg">Allergie o intolleranze</label><input id="allerg" placeholder="Es. senza glutine"></div>
+     </div>
+     <div class="field"><label for="note">Una nota per noi</label><textarea id="note" placeholder="Es. un tavolo tranquillo, una sorpresa per il dolce"></textarea></div>
+    </fieldset>
+   </form>
+
+   <aside class="ticket" aria-live="polite">
+    <div class="ticket-in">
+     <div class="mano" aria-hidden="true">{{MANO}}</div>
+     <p class="t-k">La tua sera da</p>
+     <h3>Vita Osteria</h3>
+     <dl>
+      <div><dt>Sera</dt><dd id="o-day" class="empty">da scegliere</dd></div>
+      <div><dt>Ora</dt><dd id="o-time" class="empty">da scegliere</dd></div>
+      <div><dt>Persone</dt><dd id="o-ppl">2</dd></div>
+      <div><dt>Occasione</dt><dd id="o-occ" class="empty">facoltativa</dd></div>
+      <div><dt>Percorso</dt><dd id="o-path" class="empty">facoltativo</dd></div>
+     </dl>
+     <button class="btn btn-navy go" id="send" type="button">{{WA}} Invia su WhatsApp</button>
+     <p class="prev-note" id="prev-note" hidden>Anteprima: questo pulsante aprirà il WhatsApp del locale quando il sito sarà online.</p>
+     <a class="alt" href="https://www.thefork.it/ristorante/vita-osteria-r825053" target="_blank" rel="noopener" data-t="thefork">Oppure prenota su TheFork</a>
+     <a class="alt" href="tel:+393476690177" data-t="tel">Chiama il <span style="white-space:nowrap">347 669 0177</span></a>
+     <span class="vita-s" aria-hidden="true">{{VITA}}</span>
+    </div>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="events" id="eventi">
+ <div class="wrap ev">
+  <div class="ev-ph rv">
+   <div class="big"><img src="img/sala.jpg" width="1080" height="450" alt="La sala di Vita Osteria apparecchiata per un evento, con fiori di campo sui tavoli" loading="lazy"></div>
+   <div class="small"><img src="img/menu-vita.jpg" width="900" height="900" alt="Il menu di Vita Osteria" loading="lazy"></div>
+  </div>
+  <div class="ev-txt rv">
+   <p class="kick">Festeggia con noi</p>
+   <h2>I tuoi eventi, <i>sotto le nostre volte</i></h2>
+   <p>Il tuo evento speciale merita la cornice giusta. Tavolate apparecchiate, fiori di campo e la cucina di VITA per i momenti da ricordare.</p>
+   <ul class="dates">
+    <li><b>San Valentino</b><span>Il menu di coppia, con una bottiglia della cantina Catabbo inclusa.</span></li>
+    <li><b>Halloween</b><span>Il menu firmato VITA: tartare di tonno, risotto alla zucca con ragù di seppia al nero, polpo scottato, foresta nera.</span></li>
+    <li><b>La tua festa</b><span>Compleanni, anniversari, cene di lavoro. Raccontaci l'idea e la prepariamo insieme.</span></li>
+   </ul>
+   <button class="btn btn-navy" type="button" id="ev-btn">{{WA}} Chiedi per un evento</button>
+   <p class="prev-note" id="ev-note" hidden>Anteprima: questo pulsante aprirà il WhatsApp del locale quando il sito sarà online.</p>
+  </div>
+ </div>
+</section>
+
+<section class="where" id="dove">
+ <div class="wrap where-grid">
+  <div class="rv">
+   <p class="kick">Dove siamo</p>
+   <h2>Via Oberdan 3, Termoli</h2>
+   <p class="addr">Via Guglielmo Oberdan, 3<br>86039 Termoli (CB)</p>
+   <table class="hours" id="hours" aria-label="Orari di apertura">
+    <tbody>
+     <tr data-d="1"><td>Lunedì</td><td>19:30 alle 23:00</td></tr>
+     <tr data-d="2"><td>Martedì</td><td>19:30 alle 23:00</td></tr>
+     <tr data-d="3" class="off"><td>Mercoledì</td><td>Riposo</td></tr>
+     <tr data-d="4"><td>Giovedì</td><td>19:00 alle 23:00</td></tr>
+     <tr data-d="5"><td>Venerdì</td><td>19:30 alle 23:00</td></tr>
+     <tr data-d="6"><td>Sabato</td><td>19:30 alle 23:00</td></tr>
+     <tr data-d="0"><td>Domenica</td><td>19:30 alle 23:00</td></tr>
+    </tbody>
+   </table>
+   <ul class="badges">
+    <li><b>4,6</b> su Google</li>
+    <li>Animali ammessi</li>
+    <li>Wi-Fi</li>
+    <li>LGBTQ+ friendly</li>
+   </ul>
+   <div class="links">
+    <a class="btn btn-navy" href="https://www.google.com/maps/search/?api=1&query=Vita+Osteria+Via+Guglielmo+Oberdan+3+Termoli" target="_blank" rel="noopener" data-t="maps">{{PIN}} Apri in Maps</a>
+    <a class="btn btn-out" href="tel:+393476690177" data-t="tel">{{TEL}} 347 669 0177</a>
+    <a class="btn btn-out" href="https://www.instagram.com/vitaosteria_termoli/" target="_blank" rel="noopener" data-t="ig">{{IG}} Instagram</a>
+   </div>
+  </div>
+  <div class="map rv">
+   <iframe title="Mappa di Vita Osteria a Termoli" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Vita+Osteria,+Via+Guglielmo+Oberdan+3,+86039+Termoli+CB&z=16&output=embed"></iframe>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>
+   <div class="brandf"><span class="mano">{{MANO}}</span><span class="vita">{{VITA}}</span></div>
+   <p>Cucina esperienziale. Via Guglielmo Oberdan 3, 86039 Termoli (CB). Tel. <a href="tel:+393476690177">347 669 0177</a></p>
+  </div>
+  <p class="credit">Sito realizzato da <a href="https://instagram.com/sentiero.ai" target="_blank" rel="noopener">Sentiero AI</a></p>
+ </div>
+</footer>
+
+<div class="mbar">
+ <a class="btn btn-navy" href="#esperienza" data-t="bar_prenota">Prenota</a>
+ <a class="btn btn-out" href="tel:+393476690177" data-t="bar_tel">{{TEL}} Chiama</a>
+</div>
+
+<script>
+(function(){"use strict";
+var WHATSAPP_NUMBER = ""; // anteprima: vuoto. Online: "393476690177"
+window.dataLayer = window.dataLayer || [];
+function track(ev, data){ try{ window.dataLayer.push(Object.assign({event:ev}, data||{})); }catch(e){} }
+function wa(text){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text); }
+function $(s, r){ return (r||document).querySelector(s); }
+function $$(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+var RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* orari: 0 = domenica. [apertura, chiusura] in minuti */
+var H = {0:[1170,1380],1:[1170,1380],2:[1170,1380],3:null,4:[1140,1380],5:[1170,1380],6:[1170,1380]};
+var GIORNI = ["domenica","lunedì","martedì","mercoledì","giovedì","venerdì","sabato"];
+var MESI = ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
+function hm(m){ var h = Math.floor(m/60), mm = m%60; return h + ":" + (mm<10?"0":"") + mm; }
+
+/* ora di Roma (con ?t=HH:MM&d=N per i test) */
+function romeNow(){
+ var p = {}; new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(x){ p[x.type]=x.value; });
+ var base = new Date(Date.UTC(+p.year, +p.month-1, +p.day, 12));
+ var mins = (+p.hour)*60 + (+p.minute);
+ var q = new URLSearchParams(location.search);
+ if (q.get("t")) { var t = q.get("t").split(":"); mins = (+t[0])*60 + (+(t[1]||0)); }
+ if (q.get("d") !== null && q.get("d") !== "") { var d = +q.get("d"); base.setUTCDate(base.getUTCDate() + ((d - base.getUTCDay() + 7) % 7)); }
+ return {date:base, dow:base.getUTCDay(), mins:mins};
+}
+var NOW = romeNow();
+
+function nextOpen(fromDow){
+ for (var i=1;i<8;i++){ var d=(fromDow+i)%7; if (H[d]) return {i:i, d:d}; }
+}
+(function status(){
+ var el = $("#status"), sp = $("span", el), h = H[NOW.dow], txt, cls;
+ if (h && NOW.mins < h[0]) { txt = "Stasera aperti dalle " + hm(h[0]); cls = "soon"; }
+ else if (h && NOW.mins < h[1]) { txt = "Aperti ora, fino alle " + hm(h[1]); cls = "open"; }
+ else {
+  var n = nextOpen(NOW.dow), when = n.i===1 ? "domani" : GIORNI[n.d];
+  txt = (h ? "Chiusi ora. " : "Oggi riposo. ") ; txt += (when.charAt(0).toUpperCase()+when.slice(1)) + " dalle " + hm(H[n.d][0]);
+  cls = "closed";
+ }
+ sp.textContent = txt; el.className = "status " + cls;
+ var row = $('#hours tr[data-d="'+NOW.dow+'"]'); if (row) row.classList.add("today");
+})();
+
+/* menu del telefono */
+var burger = $("#burger");
+function closeMenu(){ document.body.classList.remove("menu-open"); burger.setAttribute("aria-expanded","false"); burger.setAttribute("aria-label","Apri il menu"); }
+burger.addEventListener("click", function(){
+ var open = document.body.classList.toggle("menu-open");
+ burger.setAttribute("aria-expanded", open ? "true" : "false");
+ burger.setAttribute("aria-label", open ? "Chiudi il menu" : "Apri il menu");
+});
+$$("#nav a").forEach(function(a){ a.addEventListener("click", closeMenu); });
+document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeMenu(); });
+
+/* topo solido */
+var top = $("#top");
+function onScroll(){ top.classList.toggle("solid", window.scrollY > 40); }
+window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+/* reveal */
+if ("IntersectionObserver" in window && !RM) {
+ var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); }, {rootMargin:"0px 0px -8% 0px"});
+ $$(".rv").forEach(function(el){ io.observe(el); });
+} else { $$(".rv").forEach(function(el){ el.classList.add("in"); }); }
+
+/* foto del topo */
+var slides = $$("#slides img"), caps = [["Risotto","con tartare di scampi"],["L'Orata","in crema di carote e capperi"],["Spaghetto","alle vongole e bottarga"]], cur = 0;
+if (!RM) setInterval(function(){
+ if (document.hidden) return;
+ slides[cur].classList.add("off"); slides[cur].classList.remove("zoom");
+ cur = (cur+1) % slides.length;
+ slides[cur].classList.remove("off");
+ requestAnimationFrame(function(){ slides[cur].classList.add("zoom"); });
+ var c = $("#cap"); c.innerHTML = "<b>"+caps[cur][0]+"</b>"+caps[cur][1];
+}, 5200);
+
+/* carosello */
+(function(){
+ var car = $("#car"), tr = $(".track", car), pv = $(".prev", car), nx = $(".next", car);
+ function step(){ var d = $(".dish", tr); return d ? d.getBoundingClientRect().width + 22 : 300; }
+ function upd(){ pv.disabled = tr.scrollLeft < 8; nx.disabled = tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 8; }
+ pv.addEventListener("click", function(){ tr.scrollBy({left:-step(), behavior: RM?"auto":"smooth"}); });
+ nx.addEventListener("click", function(){ tr.scrollBy({left:step(), behavior: RM?"auto":"smooth"}); });
+ tr.addEventListener("scroll", upd, {passive:true}); window.addEventListener("resize", upd); upd();
+})();
+
+/* ===== componi la tua sera ===== */
+var S = {day:null, time:null, ppl:2, occ:null, path:null, picks:[]};
+var DISHES = [
+ {id:"vongole", n:"Spaghetto alle vongole e bottarga", img:"img/vongole.jpg", p:"mare"},
+ {id:"orata", n:"L'Orata in crema di carote", img:"img/orata.jpg", p:"mare"},
+ {id:"scampi", n:"Risotto con tartare di scampi", img:"img/risotto-scampi.jpg", p:"mare"},
+ {id:"carpaccio", n:"Carpaccio sul pane tostato", img:"img/carpaccio.jpg", p:"terra"}
+];
+var OCC = ["Cena a due","Anniversario","Compleanno","Tra amici","Cena di lavoro","Solo per gustare"];
+var PATHS = [
+ {id:"mare", b:"Mare", s:"pesce e crostacei"},
+ {id:"terra", b:"Terra", s:"carne e prodotti del territorio"},
+ {id:"cucina", b:"Decidete voi", s:"ci affidiamo alla cucina"}
+];
+
+function chip(name, val, html, checked){
+ var id = name + "-" + String(val).replace(/[^a-z0-9]/gi,"");
+ return '<div class="chip"><input type="radio" name="'+name+'" id="'+id+'" value="'+val+'"'+(checked?" checked":"")+'><label for="'+id+'">'+html+'</label></div>';
+}
+/* sere: 14 giorni, senza mercoledì; oggi solo se c'è ancora tempo */
+var days = [], dEl = $("#days");
+for (var i=0; days.length<12 && i<20; i++){
+ var dt = new Date(NOW.date.getTime()); dt.setUTCDate(dt.getUTCDate()+i);
+ var dw = dt.getUTCDay(); if (!H[dw]) continue;
+ if (i===0 && NOW.mins > 22*60 - 30) continue;
+ days.push({i:i, dt:dt, dw:dw});
+}
+dEl.innerHTML = days.map(function(d){
+ var lab = d.i===0 ? "Stasera" : d.i===1 ? "Domani" : GIORNI[d.dw].slice(0,3);
+ return chip("day", d.i, "<small>"+lab+"</small><b>"+d.dt.getUTCDate()+"</b><span>"+MESI[d.dt.getUTCMonth()].slice(0,3)+"</span>");
+}).join("");
+function dayLabel(d){ var s = GIORNI[d.dw] + " " + d.dt.getUTCDate() + " " + MESI[d.dt.getUTCMonth()]; return d.i===0 ? "stasera, " + s : d.i===1 ? "domani, " + s : s; }
+
+function renderTimes(){
+ var tEl = $("#times"), d = S.day, h = d ? H[d.dw] : [1170,1380], out = [];
+ for (var m = h[0]; m <= 22*60; m += 30){
+  if (d && d.i===0 && m < NOW.mins + 30) continue;
+  out.push(chip("time", hm(m).replace(":",""), hm(m), S.time===hm(m)));
+ }
+ if (S.time && out.join("").indexOf('value="'+S.time.replace(":","")+'"') < 0) S.time = null;
+ tEl.innerHTML = out.join("") || '<p class="rest">Per stasera scrivici direttamente.</p>';
+}
+$("#occ").innerHTML = OCC.map(function(o){ return chip("occ", o, o); }).join("");
+$("#paths").innerHTML = PATHS.map(function(p){ return chip("path", p.id, "<b>"+p.b+"</b><span>"+p.s+"</span>"); }).join("");
+function renderPicks(){
+ var list = DISHES.filter(function(x){ return !S.path || S.path==="cucina" || x.p===S.path; });
+ $("#picks").innerHTML = list.map(function(x){
+  return '<div class="pick"><input type="checkbox" id="pk-'+x.id+'" value="'+x.id+'"'+(S.picks.indexOf(x.id)>=0?" checked":"")+'><label for="pk-'+x.id+'"><img src="'+x.img+'" alt="" width="148" height="110" loading="lazy"><span>'+x.n+'</span></label></div>';
+ }).join("");
+ S.picks = S.picks.filter(function(id){ return list.some(function(x){ return x.id===id; }); });
+}
+renderTimes(); renderPicks();
+
+function setDd(id, val, ph){ var el = $(id); el.textContent = val || ph; el.classList.toggle("empty", !val); }
+function ticket(){
+ setDd("#o-day", S.day ? dayLabel(S.day) : "", "da scegliere");
+ setDd("#o-time", S.time ? "alle " + S.time : "", "da scegliere");
+ setDd("#o-ppl", S.ppl + (S.ppl===1 ? " persona" : " persone"), "");
+ setDd("#o-occ", S.occ || "", "facoltativa");
+ var p = PATHS.filter(function(x){ return x.id===S.path; })[0];
+ var pk = S.picks.map(function(id){ return DISHES.filter(function(x){ return x.id===id; })[0].n; });
+ setDd("#o-path", (p ? p.b : "") + (pk.length ? (p ? ", " : "") + pk.join(", ") : ""), "facoltativo");
+}
+$("#exp").addEventListener("change", function(e){
+ var t = e.target;
+ if (t.name==="day"){ S.day = days.filter(function(d){ return String(d.i)===t.value; })[0]; renderTimes(); track("exp_day"); }
+ else if (t.name==="time"){ S.time = t.value.slice(0,-2) + ":" + t.value.slice(-2); }
+ else if (t.name==="occ"){ S.occ = t.value; }
+ else if (t.name==="path"){ S.path = t.value; renderPicks(); }
+ else if (t.closest && t.closest("#picks")){ S.picks = $$("#picks input:checked").map(function(x){ return x.value; }); }
+ ticket();
+});
+function setPpl(n){ S.ppl = Math.max(1, Math.min(30, n)); $("#ppl").textContent = S.ppl; ticket(); }
+$("#minus").addEventListener("click", function(){ setPpl(S.ppl-1); });
+$("#plus").addEventListener("click", function(){ setPpl(S.ppl+1); });
+
+function message(){
+ var L = ["Buonasera! Vorrei prenotare un tavolo da Vita Osteria."];
+ L.push("Sera: " + (S.day ? dayLabel(S.day) : "da concordare"));
+ L.push("Ora: " + (S.time || "da concordare"));
+ L.push("Persone: " + S.ppl);
+ if (S.occ) L.push("Occasione: " + S.occ.toLowerCase());
+ var p = PATHS.filter(function(x){ return x.id===S.path; })[0];
+ if (p) L.push("Percorso: " + (p.id==="cucina" ? "decidete voi, ci affidiamo alla cucina" : p.b.toLowerCase()));
+ if (S.picks.length) L.push("Se sono in menu, mi incuriosiscono: " + S.picks.map(function(id){ return DISHES.filter(function(x){ return x.id===id; })[0].n; }).join(", "));
+ if ($("#wine").checked) L.push("Vorrei un consiglio sul vino in abbinamento.");
+ var a = $("#allerg").value.trim(); if (a) L.push("Allergie o intolleranze: " + a);
+ var n = $("#note").value.trim(); if (n) L.push("Nota: " + n);
+ var nm = $("#nome").value.trim(); if (nm) L.push("A nome di: " + nm);
+ L.push("Grazie, aspetto la vostra conferma.");
+ return L.join("\n");
+}
+function openWa(text, ev, noteEl){
+ track(ev, {preview: !WHATSAPP_NUMBER});
+ if (!WHATSAPP_NUMBER){ if (noteEl) noteEl.hidden = false; window.__lastWa = text; return; }
+ window.open(wa(text), "_blank", "noopener");
+}
+$("#send").addEventListener("click", function(){
+ if (!S.day || !S.time){
+  var miss = !S.day ? $("#days") : $("#times");
+  miss.closest("fieldset").scrollIntoView({behavior: RM?"auto":"smooth", block:"center"});
+  var f = $("input", miss); if (f) setTimeout(function(){ f.focus({preventScroll:true}); }, 400);
+  var o = !S.day ? $("#o-day") : $("#o-time"); o.textContent = "scegli qui a sinistra"; o.classList.add("empty");
+  return;
+ }
+ openWa(message(), "exp_send", $("#prev-note"));
+});
+$("#ev-btn").addEventListener("click", function(){
+ openWa("Buonasera! Vorrei organizzare un evento da Vita Osteria. Potete darmi qualche informazione?", "event_ask", $("#ev-note"));
+});
+$$("[data-t]").forEach(function(a){ a.addEventListener("click", function(){ track("click_" + a.getAttribute("data-t")); }); });
+window.__vita = {message: message, S: S};
+})();
+</script>
+</body>
+</html>
